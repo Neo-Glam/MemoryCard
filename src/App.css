@@ -42,7 +42,8 @@
 }
 
 .carte{
-  border: solid 1px white;
+  border: solid 1px whitesmoke;
+  border-radius: 15px;
   margin: 5px;
 }
 
@@ -51,6 +52,8 @@
     grid-template-columns: repeat(4, 1fr);
     grid-template-rows: repeat(3, 1fr);
     gap: 8px;
+    color: whitesmoke;
+    scale: 150%;
 }
 
 .score{

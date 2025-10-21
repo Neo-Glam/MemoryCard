@@ -25,6 +25,7 @@ export function Board() {
             <Card></Card>
             <Card></Card>
             <Card></Card>
+            
           </PokemonContext.Provider>
     </div>
     
