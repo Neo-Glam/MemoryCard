@@ -9,23 +9,35 @@ async function fetchPokemonInfo(id) {
 
 export function Card() {
   const [pokemon, setPokemon] = useState(null);
-  const [pokemonList,setPokemonList] = useContext(PokemonContext)
+  const [pokemonList, setPokemonList, counter, setCounter, score, setScore] =
+    useContext(PokemonContext);
 
   useEffect(() => {
     const id = Math.floor(Math.random() * (152 - 1) + 1);
-    fetchPokemonInfo(id).then(setPokemon)
-  },[pokemonList]);
+    fetchPokemonInfo(id).then(setPokemon);
+  }, [pokemonList]);
 
-  if(!pokemon){
-    return <p>Chargement...</p>
+  if (!pokemon) {
+    return <p>Chargement...</p>;
   }
 
-  return(
+  return (
     <>
-    <div className="carte" onClick={()=>{setPokemonList([...pokemonList,pokemon.id])
-    }}><h2>{pokemon.name}</h2>
-    <img src={pokemon.sprites.front_default} alt="" />
-    </div>
+      <div
+        className="carte"
+        onClick={() => {
+          if (pokemonList.includes(pokemon.id)) {
+            if(counter > score)setScore(counter);
+            setCounter(0);
+            setPokemonList([])
+          } else {
+            setPokemonList([...pokemonList, pokemon.id]);
+            setCounter(counter + 1);
+          }
+        }}
+      >
+        <img src={pokemon.sprites.front_default} alt="" />
+      </div>
     </>
-  )
+  );
 }

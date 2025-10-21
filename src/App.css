@@ -40,3 +40,23 @@
 .read-the-docs {
   color: #888;
 }
+
+.carte{
+  border: solid 1px white;
+  margin: 5px;
+}
+
+.plateau{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    gap: 8px;
+}
+
+.score{
+  grid-column: span 4 / span 4;
+}
+
+img{
+  pointer-events: none;
+}
