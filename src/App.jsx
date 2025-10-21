@@ -1,16 +1,11 @@
 import './App.css'
-import { Card } from './card'
+import { Board } from './board'
 
 function App() {
 
   return (
     <>
-    <Card></Card>
-    <Card></Card>
-    <Card></Card>
-    <Card></Card>
-    <Card></Card>
-    <Card></Card>
+ <Board></Board>
     </>
   )
 }
