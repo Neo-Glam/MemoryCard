@@ -1,16 +1,66 @@
-# React + Vite
+- Memory Card Game
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Un mini-jeu React où le joueur doit cliquer sur des cartes qu’il n’a jamais sélectionnées auparavant.
+Les images des cartes sont récupérées dynamiquement via une API externe.
 
-Currently, two official plugins are available:
+- Fonctionnement du jeu
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Le jeu affiche un ensemble de cartes, chacune avec une image obtenue depuis une API.
 
-## React Compiler
+Le joueur doit cliquer sur une carte qu’il n’a encore jamais vue / sélectionnée durant la partie.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+À chaque clic correct :
 
-## Expanding the ESLint configuration
+Le score augmente
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Les cartes sont mélangées
+
+Si le joueur clique sur une carte déjà sélectionnée :
+
+La partie se termine
+
+Le score est réinitialisé
+
+Le jeu affiche également :
+
+Le score actuel
+
+Le meilleur score (record)
+
+- Fonctionnalités
+
+Récupération d’images via une API (images différentes à chaque partie)
+
+Mélange dynamique des cartes après chaque clic
+
+Système de score + meilleur score
+
+Gestion de l’état avec React
+
+Interface simple et responsive
+
+- Technologies utilisées
+
+React (Hooks, composants fonctionnels)
+
+Fetch API (appel d’API pour les images)
+
+CSS (mise en page et animations)
+
+- Objectifs pédagogiques
+
+Ce projet m’a permis de pratiquer :
+
+La gestion d’état avec useState et useEffect
+
+Le traitement de données venant d’une API
+
+Le mélange d’un tableau (shuffle)
+
+La logique de jeu et le suivi des scores
+
+La structuration d’une application React
+
+📄 À propos
+
+Ce projet a été réalisé à des fins d’apprentissage, notamment pour renforcer mes compétences en React, la manipulation d’API et la création de petits jeux interactifs.
